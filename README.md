@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Projeto: NotebookLM para Observabilidade com Zabbix, Prometheus e Grafana no Kubernetes
 
 ## 1. Contexto e Objetivos
@@ -238,4 +237,3 @@ O resultado final foi um caderno temático com foco prático, aplicado a um cen�
 =======
 # notebooklm-observabilidade-kubernetes-fortigate
 Desenvolver um projeto simples e evolutivo de observabilidade em Kubernetes, gerenciado por Rancher, separando a implementação em etapas claras e utilizando o NotebookLM como apoio para estudo, planejamento e revisão técnica contínua.
->>>>>>> 258a83997fbe9b497f1f149e29fe5bec6b545708
